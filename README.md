@@ -53,7 +53,7 @@ Todo export é chamado no **lado servidor** do seu script: o Shield sabe qual re
 
 ## English
 
-Mengazo Shield is a server-side anticheat for FiveM roleplay servers. It catches noclip, aimbot, magic bullet, godmode, speed hacks, cheat menus, Lua executors, event triggers and entity spam from the server side, records video proof of every automatic ban, and recognizes what the server's own scripts do so clean players are not banned. Works with vRP, vRPex, Creative, ESX, QBCore, Qbox and custom frameworks. More at [shield.mengazo.com/en](https://shield.mengazo.com/en/).
+Mengazo Shield is a server-side anticheat for FiveM roleplay servers. It catches noclip, aimbot, magic bullet, godmode, speed hacks, cheat menus, Lua executors, event triggers and entity spam from the server side, records video proof of every automatic ban, and recognizes what the server's own scripts do so clean players are not banned. Works with vRP, vRPex, Creative, ESX, QBCore, Qbox and custom frameworks. More at [shield.mengazo.com/en](https://shield.mengazo.com/en/), with the [installation guide](https://shield.mengazo.com/en/docs/installation) and the [best FiveM anticheat in 2026 comparison](https://shield.mengazo.com/en/guides/best-fivem-anticheat).
 
 ## Español
 

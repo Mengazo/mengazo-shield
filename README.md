@@ -43,6 +43,7 @@ Todo export é chamado no **lado servidor** do seu script: o Shield sabe qual re
 ## Guias
 
 - [Melhor anticheat para FiveM em 2026: comparação](https://shield.mengazo.com/guias/melhor-anticheat-fivem)
+- [Anticheat FiveM Brasil: como escolher para a sua cidade](https://shield.mengazo.com/guias/anticheat-fivem-brasil)
 - [Anticheat para vRP, vRPex e Creative](https://shield.mengazo.com/guias/anticheat-vrp)
 - [Anticheat para ESX, QBCore e Qbox](https://shield.mengazo.com/guias/anticheat-esx-qbcore)
 - [Cheats de FiveM em 2026](https://shield.mengazo.com/guias/cheats-fivem-2026)
